@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+*.egg-info/
+dist/
+build/
+
+# Playwright
+playwright-report/
+test-results/
+storage_state.json
+
+# Auth/session storage
+.auth/
+
+# Browser profile (persistent Chrome user data directory)
+.browser-profile/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Agent/planning docs (not for git deliverables)
+AGENTS.md
+SPEC.md
+TASKS.md
+NOTES.md
+*.md.local
+
+# Logs
+*.log
+logs/
+
+# Output (dry-run reports, generated files)
+output/

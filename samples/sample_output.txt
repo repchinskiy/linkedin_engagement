@@ -1,0 +1,214 @@
+07:38:24  INFO  ============================================================
+07:38:24  INFO  LINKEDIN ENGAGEMENT — FULL WORKFLOW
+07:38:24  INFO  Account:     repchinskiy@gmail.com
+07:38:24  INFO  Headless:    False
+07:38:24  INFO  Session:     persistent
+07:38:24  INFO  Like count:  10
+07:38:24  INFO  Comments:    llm (count: 2)
+07:38:24  INFO  ============================================================
+07:38:24  INFO  Using persistent profile for rep***@gmail.com: C:\Work\linkedin_engagement\.auth\persistent_profiles\f881b2706f1431a7
+07:38:26  INFO  Created persistent context at C:\Work\linkedin_engagement\.auth\persistent_profiles\f881b2706f1431a7
+07:38:26  INFO  ============================================================
+07:38:26  INFO  STEP 1 — AUTHENTICATION
+07:38:26  INFO  ============================================================
+07:38:26  INFO  Checking existing session by opening protected feed page...
+07:38:31  INFO  Existing session validated via feed access
+07:38:31  INFO  Session valid — skipping login
+07:38:31  INFO  Authenticated successfully
+07:38:31  INFO  ============================================================
+07:38:31  INFO  STEP 2 — FEED SCORING
+07:38:31  INFO  ============================================================
+07:38:31  INFO  [feed] Starting feed collection (target: ~20 valid posts)...
+07:38:31  INFO  [feed] Opening LinkedIn feed...
+07:38:33  INFO  [scroll] Detecting scroll container...
+07:38:33  INFO  [scroll] Container: method=container, selector=[data-feed-scroll], scrollHeight=5955, clientHeight=1028
+07:38:35  INFO  [feed] Scroll 1/15: 11 elements, 11 unique, 11 with extracted text
+07:38:37  INFO  [feed] Scroll 2/15: 11 elements, 11 unique, 11 with extracted text
+07:38:38  INFO  [feed] Scroll 3/15: 11 elements, 11 unique, 11 with extracted text
+07:38:40  INFO  [feed] Scroll 4/15: 11 elements, 11 unique, 11 with extracted text
+07:38:44  INFO  [feed] Scroll 5/15: 16 elements, 16 unique, 16 with extracted text
+07:38:45  INFO  [feed] Scroll 6/15: 16 elements, 16 unique, 16 with extracted text
+07:38:47  INFO  [feed] Scroll 7/15: 16 elements, 16 unique, 16 with extracted text
+07:38:49  INFO  [feed] Scroll 8/15: 16 elements, 16 unique, 16 with extracted text
+07:38:49  INFO  [feed] No new posts after 3 consecutive scrolls — stopping
+07:38:49  INFO  [feed] Collection complete: 16 total, 16 with text (0 empty/filtered)
+07:38:49  INFO  [feed] Parsing complete: 16 collected, 16 valid (0 excluded for empty text)
+07:38:49  INFO  [feed] Ranking 16 candidates by score...
+07:38:49  INFO  [feed] Selecting top 10 out of 16 valid candidates...
+07:38:49  INFO  --------------------------------------------------
+07:38:49  INFO  TOP 10 POSTS BY HEURISTIC SCORE
+07:38:49  INFO  (from 16 valid posts, 0 excluded for empty text)
+07:38:49  INFO  --------------------------------------------------
+07:38:49  INFO  Candidate #1
+07:38:49  INFO  author: Mukesh Murugan
+07:38:49  INFO  score: 458.0
+07:38:49  INFO  text: You can now run a full .NET mock interview in your browser. Free. No signup, no card, nothing.
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #2
+07:38:49  INFO  author: Stanford Online
+07:38:49  INFO  score: 331.0
+07:38:49  INFO  text: Sign up to receive personalized course recommendations. Sign up to receive personalized course recommendations.
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #3
+07:38:49  INFO  author: Raytheon
+07:38:49  INFO  score: 209.0
+07:38:49  INFO  text: To address evolving threats in contested airspace, Raytheon is preparing for a rapid production restart of the MALD decoy. MALD is a battle-tested, air-launched system that attracts enemy air defense ...
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #4
+07:38:49  INFO  author: Vladyslav Kuraiev
+07:38:49  INFO  score: 160.0
+07:38:49  INFO  text: Member of the Board. Director of Logistics / Chief Supply Chain Officer - Athletics
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #5
+07:38:49  INFO  author: Jatin Keswani
+07:38:49  INFO  score: 85.0
+07:38:49  INFO  text: SRE Mastery Series #2: Master the Linux File System Structure Every SRE, DevOps & Cloud Engineer Must Know.
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #6
+07:38:49  INFO  author: Sai Reddy
+07:38:49  INFO  score: 60.0
+07:38:49  INFO  text: MCP vs RAG vs Skills 🔁
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #7
+07:38:49  INFO  author: Salil Wadke
+07:38:49  INFO  score: 52.0
+07:38:49  INFO  text: ☁️ DevOps Tool of the Day: AWS AWS has transformed the way modern applications are built, deployed, and managed. From provisioning infrastructure to automating deployments and monitoring production wo...
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #8
+07:38:49  INFO  author: Deus Robotics
+07:38:49  INFO  score: 52.0
+07:38:49  INFO  text: Visit website
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #9
+07:38:49  INFO  author: Piyush Jain
+07:38:49  INFO  score: 28.0
+07:38:49  INFO  text: Book an appointment
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  Candidate #10
+07:38:49  INFO  author: Wojtek P.
+07:38:49  INFO  score: 16.0
+07:38:49  INFO  text: Wojtek P.
+07:38:49  INFO  would_like: True
+07:38:49  INFO  ---
+07:38:49  INFO  ============================================================
+07:38:49  INFO  STEP 3 — LIKES
+07:38:49  INFO  ============================================================
+07:38:49  INFO  Liking up to 10 post(s)...
+07:38:49  INFO  >>> LIKED post by 'Mukesh Murugan' (btn aria-label='reaction button state: no reaction')
+07:38:51  INFO  >>> LIKED post by 'Stanford Online' (btn aria-label='reaction button state: no reaction')
+07:38:54  INFO  Post by 'Raytheon' already liked (btn aria-label='reaction button state: like') — skipping
+07:38:54  INFO  >>> LIKED post by 'Vladyslav Kuraiev' (btn aria-label='reaction button state: no reaction')
+07:38:56  INFO  >>> LIKED post by 'Jatin Keswani' (btn aria-label='reaction button state: no reaction')
+07:38:59  INFO  >>> LIKED post by 'Sai Reddy' (btn aria-label='reaction button state: no reaction')
+07:39:01  INFO  >>> LIKED post by 'Salil Wadke' (btn aria-label='reaction button state: no reaction')
+07:39:03  INFO  >>> LIKED post by 'Deus Robotics' (btn aria-label='reaction button state: no reaction')
+07:39:05  INFO  >>> LIKED post by 'Piyush Jain' (btn aria-label='reaction button state: no reaction')
+07:39:07  INFO  >>> LIKED post by 'Wojtek P.' (btn aria-label='reaction button state: no reaction')
+07:39:09  INFO  Liked 9/10 posts
+07:39:09  INFO  Liked posts by: Mukesh Murugan, Stanford Online, Vladyslav Kuraiev, Jatin Keswani, Sai Reddy, Salil Wadke, Deus Robotics, Piyush Jain, Wojtek P.
+07:39:09  INFO  ============================================================
+07:39:09  INFO  STEP 4 — COMMENT SUGGESTIONS
+07:39:09  INFO  ============================================================
+07:39:09  INFO  Generator: OpenAICompatibleLlmCommentGenerator
+07:40:15  INFO  Candidates: 10
+07:40:15  INFO  Selected:   2
+07:40:15  INFO  ============================================================
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #1
+07:40:15  INFO  Author: Mukesh Murugan
+07:40:15  INFO  Feed score: 458.0
+07:40:15  INFO  Should comment: True
+07:40:15  INFO  Confidence: 0.80
+07:40:15  INFO  Reason: LLM draft — insight post, topic: Free. No. No [local]. Topics detected: Free. No; Post is informational; Already has comments (engagement signal); High reaction count (visibility signal)
+07:40:15  INFO  Post text: You can now run a full .NET mock interview in your browser. Free. No signup, no card, nothing.
+07:40:15  INFO  Suggested comment: This is such a practical resource for anyone prepping for .NET roles—love how accessible you've made it!
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #2
+07:40:15  INFO  Author: Stanford Online
+07:40:15  INFO  Feed score: 331.0
+07:40:15  INFO  Should comment: False
+07:40:15  INFO  Confidence: 0.45
+07:40:15  INFO  Reason: No clear topic detected; Post is informational; High reaction count (visibility signal)
+07:40:15  INFO  Post text: Sign up to receive personalized course recommendations. Sign up to receive personalized course recommendations.
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #3
+07:40:15  INFO  Author: Raytheon
+07:40:15  INFO  Feed score: 209.0
+07:40:15  INFO  Should comment: False
+07:40:15  INFO  Confidence: 0.55
+07:40:15  INFO  Reason: Insight post — this [local]. No clear topic detected; Post is informational; Already has comments (engagement signal); High reaction count (visibility signal); Substantial post length; Not in top 2 selected for commenting
+07:40:15  INFO  Post text: To address evolving threats in contested airspace, Raytheon is preparing for a rapid production restart of the MALD decoy. MALD is a battle-tested, air-launched system that attracts enemy air defense ...
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #4
+07:40:15  INFO  Author: Vladyslav Kuraiev
+07:40:15  INFO  Feed score: 160.0
+07:40:15  INFO  Should comment: False
+07:40:15  INFO  Confidence: 0.80
+07:40:15  INFO  Reason: Insight post — Board. Director [local]. Topics detected: Board. Director, Chief Supply Chain Officer; Post is informational; Already has comments (engagement signal); High reaction count (visibility signal); Not in top 2 selected for commenting
+07:40:15  INFO  Post text: Member of the Board. Director of Logistics / Chief Supply Chain Officer - Athletics
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #5
+07:40:15  INFO  Author: Jatin Keswani
+07:40:15  INFO  Feed score: 85.0
+07:40:15  INFO  Should comment: False
+07:40:15  INFO  Confidence: 0.80
+07:40:15  INFO  Reason: Insight post — SRE Mastery Series [local]. Topics detected: SRE Mastery Series, Linux File System Structure Every SRE, Cloud Engineer Must Know.; Post is informational; Already has comments (engagement signal); High reaction count (visibility signal); Not in top 2 selected for commenting
+07:40:15  INFO  Post text: SRE Mastery Series #2: Master the Linux File System Structure Every SRE, DevOps & Cloud Engineer Must Know.
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #6
+07:40:15  INFO  Author: Sai Reddy
+07:40:15  INFO  Feed score: 60.0
+07:40:15  INFO  Should comment: False
+07:40:15  INFO  Confidence: 0.00
+07:40:15  INFO  Reason: Post too short for substantive comment
+07:40:15  INFO  Post text: MCP vs RAG vs Skills 🔁
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #7
+07:40:15  INFO  Author: Salil Wadke
+07:40:15  INFO  Feed score: 52.0
+07:40:15  INFO  Should comment: True
+07:40:15  INFO  Confidence: 1.00
+07:40:15  INFO  Reason: LLM draft — question post, topic: DevOps Tool. Topics detected: DevOps Tool, AWS AWS, Some AWS; Post invites discussion (question); Already has comments (engagement signal); High reaction count (visibility signal); Substantial post length
+07:40:15  INFO  Post text: ☁️ DevOps Tool of the Day: AWS AWS has transformed the way modern applications are built, deployed, and managed. From provisioning infrastructure to automating deployments and monitoring production wo...
+07:40:15  INFO  Suggested comment: Great breakdown of AWS services! I’ve found that understanding how they all fit together is just as important as knowing the individual tools—especially when it comes to scaling effectively.
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #8
+07:40:15  INFO  Author: Deus Robotics
+07:40:15  INFO  Feed score: 52.0
+07:40:15  INFO  Should comment: False
+07:40:15  INFO  Confidence: 0.00
+07:40:15  INFO  Reason: Post too short for substantive comment
+07:40:15  INFO  Post text: Visit website
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #9
+07:40:15  INFO  Author: Piyush Jain
+07:40:15  INFO  Feed score: 28.0
+07:40:15  INFO  Should comment: False
+07:40:15  INFO  Confidence: 0.00
+07:40:15  INFO  Reason: Post too short for substantive comment
+07:40:15  INFO  Post text: Book an appointment
+07:40:15  INFO  ---
+07:40:15  INFO  Candidate #10
+07:40:15  INFO  Author: Wojtek P.
+07:40:15  INFO  Feed score: 16.0
+07:40:15  INFO  Should comment: False
+07:40:15  INFO  Confidence: 0.00
+07:40:15  INFO  Reason: Post too short for substantive comment
+07:40:15  INFO  Post text: Wojtek P.
+07:40:15  INFO  ---
+07:40:15  INFO  Report saved: output\full_workflow_20260727_074015.json
+07:40:15  INFO  ============================================================
+07:40:15  INFO  WORKFLOW COMPLETE
+07:40:15  INFO  Posts liked: 9
+07:40:15  INFO  Comments drafted: 2/10
+07:40:15  INFO  Generator: OpenAICompatibleLlmCommentGenerator
+07:40:15  INFO  ============================================================

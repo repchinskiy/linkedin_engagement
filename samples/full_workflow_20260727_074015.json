@@ -1,0 +1,123 @@
+{
+  "meta": {
+    "timestamp": "20260727_074015",
+    "account": "repchinskiy@gmail.com",
+    "session_mode": "persistent",
+    "comment_generation_mode": "llm",
+    "liked_authors": [
+      "Mukesh Murugan",
+      "Stanford Online",
+      "Vladyslav Kuraiev",
+      "Jatin Keswani",
+      "Sai Reddy",
+      "Salil Wadke",
+      "Deus Robotics",
+      "Piyush Jain",
+      "Wojtek P."
+    ],
+    "total_candidates": 10,
+    "selected_count": 2
+  },
+  "candidates": [
+    {
+      "rank": 1,
+      "author": "Mukesh Murugan",
+      "score": 458,
+      "should_comment": true,
+      "confidence": 0.8,
+      "reason": "LLM draft — insight post, topic: Free. No. No [local]. Topics detected: Free. No; Post is informational; Already has comments (engagement signal); High reaction count (visibility signal)",
+      "text": "You can now run a full .NET mock interview in your browser. Free. No signup, no card, nothing.",
+      "suggested_comment": "This is such a practical resource for anyone prepping for .NET roles—love how accessible you've made it!"
+    },
+    {
+      "rank": 2,
+      "author": "Stanford Online",
+      "score": 331,
+      "should_comment": false,
+      "confidence": 0.45,
+      "reason": "No clear topic detected; Post is informational; High reaction count (visibility signal)",
+      "text": "Sign up to receive personalized course recommendations. Sign up to receive personalized course recommendations.",
+      "suggested_comment": null
+    },
+    {
+      "rank": 3,
+      "author": "Raytheon",
+      "score": 209,
+      "should_comment": false,
+      "confidence": 0.55,
+      "reason": "Insight post — this [local]. No clear topic detected; Post is informational; Already has comments (engagement signal); High reaction count (visibility signal); Substantial post length; Not in top 2 selected for commenting",
+      "text": "To address evolving threats in contested airspace, Raytheon is preparing for a rapid production restart of the MALD decoy. MALD is a battle-tested, air-launched system that attracts enemy air defense fire and reduces risk for aircraft operating in contested environments. Learn how investments in manufacturing, modular design and supplier readiness are positioning the program to meet growing demand from the U.S. and NATO allies: https://rtxcorp.co/4wojcdN",
+      "suggested_comment": null
+    },
+    {
+      "rank": 4,
+      "author": "Vladyslav Kuraiev",
+      "score": 160,
+      "should_comment": false,
+      "confidence": 0.8,
+      "reason": "Insight post — Board. Director [local]. Topics detected: Board. Director, Chief Supply Chain Officer; Post is informational; Already has comments (engagement signal); High reaction count (visibility signal); Not in top 2 selected for commenting",
+      "text": "Member of the Board. Director of Logistics / Chief Supply Chain Officer - Athletics",
+      "suggested_comment": null
+    },
+    {
+      "rank": 5,
+      "author": "Jatin Keswani",
+      "score": 85,
+      "should_comment": false,
+      "confidence": 0.8,
+      "reason": "Insight post — SRE Mastery Series [local]. Topics detected: SRE Mastery Series, Linux File System Structure Every SRE, Cloud Engineer Must Know.; Post is informational; Already has comments (engagement signal); High reaction count (visibility signal); Not in top 2 selected for commenting",
+      "text": "SRE Mastery Series #2: Master the Linux File System Structure Every SRE, DevOps & Cloud Engineer Must Know.",
+      "suggested_comment": null
+    },
+    {
+      "rank": 6,
+      "author": "Sai Reddy",
+      "score": 60,
+      "should_comment": false,
+      "confidence": 0.0,
+      "reason": "Post too short for substantive comment",
+      "text": "MCP vs RAG vs Skills 🔁",
+      "suggested_comment": null
+    },
+    {
+      "rank": 7,
+      "author": "Salil Wadke",
+      "score": 52,
+      "should_comment": true,
+      "confidence": 1.0,
+      "reason": "LLM draft — question post, topic: DevOps Tool. Topics detected: DevOps Tool, AWS AWS, Some AWS; Post invites discussion (question); Already has comments (engagement signal); High reaction count (visibility signal); Substantial post length",
+      "text": "☁️ DevOps Tool of the Day: AWS AWS has transformed the way modern applications are built, deployed, and managed. From provisioning infrastructure to automating deployments and monitoring production workloads, it provides everything needed to build scalable and resilient cloud solutions. Some AWS services I frequently work with include: 🔹 EC2 – Virtual Servers 🔹 VPC – Secure Networking 🔹 IAM – Identity & Access Management 🔹 S3 – Object Storage 🔹 EKS – Kubernetes on AWS 🔹 ECS & Fargate – Container Services 🔹 Lambda – Serverless Computing 🔹 CloudWatch – Monitoring & Alerting 🔹 CloudFormation & Terraform – Infrastructure as Code 🔹 Route 53 – DNS Management 💡 Key Takeaway: Learning AWS isn't about memorizing every service—it's about understanding which service solves a specific business or technical problem. Choosing the right AWS service can improve scalability, security, reliability, and cost efficiency. I'm continuously exploring AWS services and best practices to build secure, automated, and highly available cloud infrastructure. 👉 Which AWS service do you use the most in your projects, and why? Let's discuss in the comments! #AWS #DevOps #CloudComputing #Cloud #Docker #Kubernetes #Terraform #Linux #Automation #InfrastructureAsCode #CloudNative #Monitoring #AWSCloud #DevOpsEngineer #TechCommunity … more",
+      "suggested_comment": "Great breakdown of AWS services! I’ve found that understanding how they all fit together is just as important as knowing the individual tools—especially when it comes to scaling effectively."
+    },
+    {
+      "rank": 8,
+      "author": "Deus Robotics",
+      "score": 52,
+      "should_comment": false,
+      "confidence": 0.0,
+      "reason": "Post too short for substantive comment",
+      "text": "Visit website",
+      "suggested_comment": null
+    },
+    {
+      "rank": 9,
+      "author": "Piyush Jain",
+      "score": 28,
+      "should_comment": false,
+      "confidence": 0.0,
+      "reason": "Post too short for substantive comment",
+      "text": "Book an appointment",
+      "suggested_comment": null
+    },
+    {
+      "rank": 10,
+      "author": "Wojtek P.",
+      "score": 16,
+      "should_comment": false,
+      "confidence": 0.0,
+      "reason": "Post too short for substantive comment",
+      "text": "Wojtek P.",
+      "suggested_comment": null
+    }
+  ]
+}
